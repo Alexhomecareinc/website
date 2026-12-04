@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Home Care, Inc. | Saint Paul, Minnesota</title>
+<meta name="description" content="Alex Home Care, Inc. - 245D home and community-based services, PCA/CFSS and in-home support across Minnesota. Saint Paul, MN. (651) 788-7855.">
+<meta property="og:title" content="Alex Home Care, Inc.">
+<meta property="og:description" content="Home care services across Minnesota since 2014. Saint Paul, MN.">
+<style>
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#fff}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+#w{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:600 18px Georgia,serif;color:#0B2545}
+</style>
+</head>
+<body>
+<div id="w">Alex Home Care, Inc.</div>
+<script>
+(function(){
+  var BASE="https://script.google.com/macros/s/AKfycbzg0OVig9ejHEj5xCjnALU7iKVDTutqCRQ2ktWXyHFCpzP1OU5XLTHcOA5t8s2rvDU/exec?p=site";
+  var seg=(location.pathname.split("/").filter(Boolean)[0]||"").toLowerCase().replace(/[^a-z-]/g,"");
+  var q=new URLSearchParams(location.search);
+  var go=seg&&seg!=="index"&&seg!=="welcome"?seg:(q.get("go")||"");
+  var src=BASE+(go?"&go="+encodeURIComponent(go):"")+(q.get("theme")?"&theme="+encodeURIComponent(q.get("theme")):"");
+  var f=document.createElement("iframe");
+  f.src=src; f.title="Alex Home Care, Inc.";
+  f.setAttribute("allow","clipboard-write; fullscreen; autoplay");
+  f.onload=function(){var w=document.getElementById("w");if(w)w.remove();};
+  document.body.appendChild(f);
+})();
+</script>
+<noscript><p style="padding:20px;font-family:sans-serif">Alex Home Care, Inc. &middot; 1533 University Ave W, Suite 102, Saint Paul, MN 55104 &middot; (651) 788-7855</p></noscript>
+</body>
+</html>
